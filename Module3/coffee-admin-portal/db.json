@@ -1,0 +1,33 @@
+{
+  "store_info": [
+    {
+      "id": "1",
+      "name": "Coffee R Us",
+      "description": "The go-to admin portal for managing specialty coffee inventory, origins, and pricing.",
+      "phone_number": "555-5555"
+    }
+  ],
+  "coffee": [
+    {
+      "id": "1",
+      "name": "Vanilla Bean",
+      "description": "Medium Roast, smooth nutty flavor with natural vanilla notes",
+      "origin": "Colombia",
+      "price": 10
+    },
+    {
+      "id": "2",
+      "name": "House Blend",
+      "description": "Dark Roast, rich full-bodied flavor with cocoa undertones",
+      "origin": "Vietnam",
+      "price": 12
+    },
+    {
+      "id": "3",
+      "name": "Kenyan AA",
+      "description": "Light-Medium Roast, bright citrus acidity and berry finish",
+      "origin": "Kenya",
+      "price": 15.5
+    }
+  ]
+}
